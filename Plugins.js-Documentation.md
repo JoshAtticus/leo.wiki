@@ -26,7 +26,7 @@ Accepts pluginName (string, required) and reload (boolean) parameters
 > `plugins.enable("plugin name", false)` - Enables plugin but does not reload
 
 ## settings
-Functions related to changing settings on leo. Dangerous account actions (deleting account, changing password, clearing tokens etc) cannot be made through Plugins.js for security reasons. List of settings can be found [here](https://github.com/JoshAtticus/leo/blob/4f0e91d2c1e2e85f357164b866a23468c232a771/script.js#L1884-L1897).
+Functions related to changing settings on leo. Dangerous account actions (deleting account, changing password, clearing tokens etc) cannot be made through Plugins.js for security reasons. List of settings can be found [here](https://github.com/JoshAtticus/leo/wiki/Settings-List).
 ### disable
 Disables the specified setting. Returns an error if specified setting does not exist.
 
