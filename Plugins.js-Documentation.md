@@ -25,6 +25,20 @@ Accepts pluginName (string, required) and reload (boolean) parameters
 >
 > `plugins.enable("plugin name", false)` - Enables plugin but does not reload
 
+### test
+Returns a test message to confirm Plugins.js is loaded and working.
+
+> Example usage
+>
+> `plugins.test()`
+
+### client
+Returns the client Plugins.js is loaded on
+
+> Example usage
+>
+> `plugins.client()`
+
 ## settings
 Functions related to changing settings on leo. Dangerous account actions (deleting account, changing password, clearing tokens etc) cannot be made through Plugins.js for security reasons. List of settings can be found [here](https://github.com/JoshAtticus/leo/wiki/Settings-List).
 ### disable
